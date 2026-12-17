@@ -12,11 +12,11 @@
     {
       "id": "nh",
       "order": 3,
-      "name": "Ignite | Albatross Training",
+      "name": "Ignite | Salesforce Training",
       "phase": "p4",
       "duration": 2,
       "required": 2,
-      "description": "Albatross Training 1\nAlbatross Training 2\nNH Albatross Training 1 - Builders Communities, & Lots\nNH Albatross Training 2 - Assigning Homeowners\nNH Albatross Training 3 - Creating Cash Proposals \nNH Albatross Training 4 - Smartlists"
+      "description": "Salesforce Training 1\nSalesforce Training 2\nNH Salesforce Training 1 - Builders Communities, & Lots\nNH Salesforce Training 2 - Assigning Homeowners\nNH Salesforce Training 3 - Creating Cash Proposals \nNH Salesforce Training 4 - Smartlists"
     },
     {
       "id": "sha",
