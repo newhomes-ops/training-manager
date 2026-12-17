@@ -967,9 +967,9 @@
           "courseId": "ipermit",
           "startDate": "2026-11-12",
           "endDate": "2026-11-13",
-          "result": "none",
-          "score": "",
-          "completionDate": "2026-11-16",
+          "result": "pass",
+          "score": "97%",
+          "completionDate": "2026-12-03",
           "notes": "",
           "trainer": "Mary Genevieve Mendoza"
         },
