@@ -907,10 +907,10 @@
           "courseId": "c1778610117208",
           "startDate": "2026-10-14",
           "endDate": "2026-10-14",
-          "result": "none",
-          "score": "Passed",
+          "result": "pass",
+          "score": "100%",
           "completionDate": "2026-10-23",
-          "notes": "100%",
+          "notes": "",
           "trainer": "Ronnel Gozon"
         },
         {
