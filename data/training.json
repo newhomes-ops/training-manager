@@ -947,9 +947,9 @@
           "courseId": "mp-sf",
           "startDate": "2026-12-01",
           "endDate": "2026-12-31",
-          "result": "none",
-          "score": "",
-          "completionDate": "2026-12-04",
+          "result": "pass",
+          "score": "100%",
+          "completionDate": "2026-12-07",
           "notes": "",
           "trainer": "Jecko Gevana"
         },
