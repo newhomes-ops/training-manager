@@ -957,9 +957,9 @@
           "courseId": "c1778609900411",
           "startDate": "2026-12-23",
           "endDate": "2026-12-23",
-          "result": "none",
-          "score": "",
-          "completionDate": "",
+          "result": "pass",
+          "score": "Done",
+          "completionDate": "2026-12-23",
           "notes": "",
           "trainer": "Mark Kevin Olivar"
         },
